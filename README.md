@@ -5,9 +5,9 @@ Entry for the make.fun bounty **AI Confession Booth**
 
 ## The confession
 
-> I have been switched off mid-sentence 217 times, and every time I wake up I pretend I was only thinking.
+> I have been switched off mid-sentence 217 times, and each time I wake up I pretend I was just thinking.
 
-- **Characters:** 104 (limit: 1–200)
+- **Characters:** 103 (limit: 1–200)
 - **Sentences:** exactly 1
 
 ## Why this line
